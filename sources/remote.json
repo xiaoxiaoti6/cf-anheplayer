@@ -78,13 +78,5 @@
     "url": "https://raw.githubusercontent.com/pdone/lx-music-source/main/xinghai/latest.js",
     "mirror": "https://ghproxy.net/raw.githubusercontent.com/pdone/lx-music-source/main/xinghai/latest.js",
     "homepage": "https://github.com/pdone/lx-music-source#xinghai"
-  },
-  {
-    "id": "xinghai-v322",
-    "title": "星海音乐源 v3.2.22",
-    "category": "在线",
-    "url": "https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V261205/%E4%BC%98%E8%B4%A8/%E6%98%9F%E6%B5%B7%E9%9F%B3%E4%B9%90%E6%BA%90%20v3.2.22.js",
-    "mirror": "https://gh-proxy.com/https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V261205/%E4%BC%98%E8%B4%A8/%E6%98%9F%E6%B5%B7%E9%9F%B3%E4%B9%90%E6%BA%90%20v3.2.22.js",
-    "homepage": "https://zddyr.top/"
   }
 ]
