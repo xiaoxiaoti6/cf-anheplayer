@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-07T13:45:35.368Z",
+  "updatedAt": "2026-12-07T17:24:10.615Z",
   "pc": {
     "repo": "raclen/AnhePlayer",
     "tag": "v1.0.62",
     "version": "1.0.62",
     "publishedAt": "2026-12-03T10:33:47Z",
-    "totalDownloads": 3346,
+    "totalDownloads": 3351,
     "assets": [
       {
         "name": "AnhePlayer_1.0.62_x64-setup.exe",
         "size": 5934221,
         "downloadUrl": "https://github.com/raclen/AnhePlayer/releases/download/v1.0.62/AnhePlayer_1.0.62_x64-setup.exe",
-        "downloadCount": 177
+        "downloadCount": 180
       },
       {
         "name": "AnhePlayer_1.0.62_x64-setup.exe.sig",
@@ -35,7 +35,7 @@
         "name": "latest.json",
         "size": 2143,
         "downloadUrl": "https://github.com/raclen/AnhePlayer/releases/download/v1.0.62/latest.json",
-        "downloadCount": 234
+        "downloadCount": 244
       }
     ],
     "desktopBetaDownloads": {
@@ -50,19 +50,19 @@
     "tag": "v2.0.66",
     "version": "2.0.66",
     "publishedAt": "2026-12-05T14:27:01Z",
-    "totalDownloads": 8859,
+    "totalDownloads": 8915,
     "assets": [
       {
         "name": "AnhePlayer-2.0.66-core-arm64-v8a-release-266.apk",
         "size": 7383919,
         "downloadUrl": "https://github.com/raclen/AnhePlayer-Mobile/releases/download/v2.0.66/AnhePlayer-2.0.66-core-arm64-v8a-release-266.apk",
-        "downloadCount": 364
+        "downloadCount": 412
       },
       {
         "name": "AnhePlayer-2.0.66-core-armeabi-v7a-release-266.apk",
         "size": 6598283,
         "downloadUrl": "https://github.com/raclen/AnhePlayer-Mobile/releases/download/v2.0.66/AnhePlayer-2.0.66-core-armeabi-v7a-release-266.apk",
-        "downloadCount": 34
+        "downloadCount": 42
       }
     ]
   },
@@ -71,13 +71,13 @@
     "tag": "v1.4.0",
     "version": "1.4.0",
     "publishedAt": "2026-10-21T07:26:23Z",
-    "totalDownloads": 1043,
+    "totalDownloads": 1044,
     "assets": [
       {
         "name": "anhe-downloader.exe",
         "size": 9434624,
         "downloadUrl": "https://github.com/raclen/anhe-downloader/releases/download/v1.4.0/anhe-downloader.exe",
-        "downloadCount": 1038
+        "downloadCount": 1039
       }
     ]
   },
@@ -86,13 +86,13 @@
     "tag": "v0.1.21",
     "version": "0.1.21",
     "publishedAt": "2026-12-06T15:15:12Z",
-    "totalDownloads": 148,
+    "totalDownloads": 154,
     "assets": [
       {
         "name": "AnhePlayer-iOS-v0.1.21-unsigned.ipa",
         "size": 3772453,
         "downloadUrl": "https://github.com/raclen/AnhePlayer-iOS/releases/download/v0.1.21/AnhePlayer-iOS-v0.1.21-unsigned.ipa",
-        "downloadCount": 44
+        "downloadCount": 50
       }
     ]
   }
