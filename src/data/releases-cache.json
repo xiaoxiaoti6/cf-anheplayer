@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-12T17:29:07.916Z",
+  "updatedAt": "2026-12-12T21:29:35.493Z",
   "pc": {
     "repo": "raclen/AnhePlayer",
     "tag": "v1.0.89",
     "version": "1.0.89",
     "publishedAt": "2026-12-12T13:33:34Z",
-    "totalDownloads": 4410,
+    "totalDownloads": 4416,
     "assets": [
       {
         "name": "anhe-wma-source-ffmpeg-8.1.4.tar.xz",
@@ -47,7 +47,7 @@
         "name": "AnhePlayer_1.0.89_x64-setup.exe",
         "size": 6800429,
         "downloadUrl": "https://github.com/raclen/AnhePlayer/releases/download/v1.0.89/AnhePlayer_1.0.89_x64-setup.exe",
-        "downloadCount": 6
+        "downloadCount": 10
       },
       {
         "name": "AnhePlayer_1.0.89_x64-setup.exe.sig",
@@ -71,7 +71,7 @@
         "name": "latest.json",
         "size": 4591,
         "downloadUrl": "https://github.com/raclen/AnhePlayer/releases/download/v1.0.89/latest.json",
-        "downloadCount": 19
+        "downloadCount": 37
       }
     ],
     "desktopBetaDownloads": {
@@ -86,7 +86,7 @@
     "tag": "v2.0.87",
     "version": "2.0.87",
     "publishedAt": "2026-12-12T15:57:54Z",
-    "totalDownloads": 11365,
+    "totalDownloads": 11381,
     "assets": [
       {
         "name": "anhe-wma-source-ffmpeg-8.1.4.tar.xz",
@@ -98,7 +98,7 @@
         "name": "AnhePlayer-2.0.87-core-arm64-v8a-release-287.apk",
         "size": 8930691,
         "downloadUrl": "https://github.com/raclen/AnhePlayer-Mobile/releases/download/v2.0.87/AnhePlayer-2.0.87-core-arm64-v8a-release-287.apk",
-        "downloadCount": 23
+        "downloadCount": 32
       },
       {
         "name": "AnhePlayer-2.0.87-core-armeabi-v7a-release-287.apk",
@@ -110,7 +110,7 @@
         "name": "latest-release.json",
         "size": 1553,
         "downloadUrl": "https://github.com/raclen/AnhePlayer-Mobile/releases/download/v2.0.87/latest-release.json",
-        "downloadCount": 12
+        "downloadCount": 17
       }
     ]
   },
@@ -119,13 +119,13 @@
     "tag": "v1.4.1",
     "version": "1.4.1",
     "publishedAt": "2026-12-08T12:38:22Z",
-    "totalDownloads": 1275,
+    "totalDownloads": 1279,
     "assets": [
       {
         "name": "anhe-downloader.exe",
         "size": 9463808,
         "downloadUrl": "https://github.com/raclen/anhe-downloader/releases/download/v1.4.1/anhe-downloader.exe",
-        "downloadCount": 197
+        "downloadCount": 201
       }
     ]
   },
@@ -134,7 +134,7 @@
     "tag": "v0.1.26",
     "version": "0.1.26",
     "publishedAt": "2026-12-12T01:10:00Z",
-    "totalDownloads": 341,
+    "totalDownloads": 344,
     "assets": [
       {
         "name": "anhe-wma-source-ffmpeg-8.1.4.tar.xz",
@@ -146,7 +146,7 @@
         "name": "AnhePlayer-iOS-v0.1.26-unsigned.ipa",
         "size": 4774683,
         "downloadUrl": "https://github.com/raclen/AnhePlayer-iOS/releases/download/v0.1.26/AnhePlayer-iOS-v0.1.26-unsigned.ipa",
-        "downloadCount": 34
+        "downloadCount": 37
       },
       {
         "name": "SHA256SUMS.txt",
