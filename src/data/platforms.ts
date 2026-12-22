@@ -4,7 +4,8 @@
 // 新增/调整安装包时，只改这里，无需动模板。
 
 export const GITHUB_OWNER = "raclen";
-export const GITHUB_REPO = "AnhePlayer";
+// 桌面端已迁移到独立仓库；旧 raclen/AnhePlayer 仅保留历史 Release
+export const GITHUB_REPO = "AnhePlayer-Desktop";
 export const GITHUB_REPO_URL = `https://github.com/${GITHUB_OWNER}/${GITHUB_REPO}`;
 export const RELEASES_URL = `${GITHUB_REPO_URL}/releases`;
 export const RELEASES_LATEST_URL = `${RELEASES_URL}/latest`;
@@ -26,8 +27,6 @@ export interface PlatformAsset {
   note: string;
   /** 是否为推荐首选 */
   recommended?: boolean;
-  /** 在 Release assets 文件名中匹配的子串 */
-  match: string;
   /** 兜底直链使用的完整文件名（版本号之前的 AnhePlayer_ 前缀之后部分） */
   file: string;
 }
@@ -46,19 +45,17 @@ export const PLATFORMS: PlatformAsset[] = [
     label: "安装版",
     note: "推荐 · .exe 一键安装",
     recommended: true,
-    match: "x64-setup.exe",
     file: "x64-setup.exe",
   },
   {
     id: "win-msi",
     label: "MSI 安装包",
     note: "适合批量部署 · .msi",
-    match: ".msi",
     file: "x64_en-US.msi",
   },
 ];
 
-// 内测使用独立发布标签，不能从 Windows 的 /releases/latest 推算下载链接。
+// 只有当同步缓存缺少该架构的安装包时，才回退到独立内测发布。
 export const DESKTOP_BETA_TAG = "desktop-beta-20261206";
 export const DESKTOP_BETA_PUBLISHED = "2026-12-06";
 export const DESKTOP_BETA_PACKAGES = [
